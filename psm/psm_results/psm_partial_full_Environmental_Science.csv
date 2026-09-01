@@ -1,0 +1,22 @@
+discipline,var,Full_coef,Full_SE,Match_coef,Match_SE
+Environmental Science,lag_citations,0.5533***,(0.0055),0.5415***,(0.0066)
+Environmental Science,init_citations,0.1769***,(0.0054),0.1848***,(0.0066)
+Environmental Science,funded,-0.0083,(0.0630),0.0005,(0.0774)
+Environmental Science,paper_age,-0.6895***,(0.0630),-0.7020***,(0.0760)
+Environmental Science,paper_age_sq,0.0232**,(0.0090),0.0267**,(0.0107)
+Environmental Science,mean_paper_age,0.2486,(0.3544),0.2325,(0.4372)
+Environmental Science,mean_paper_age_sq,0.0472,(0.0454),0.0443,(0.0555)
+Environmental Science,num_authors,0.0482***,(0.0099),0.0531***,(0.0123)
+Environmental Science,num_institutions,0.0314**,(0.0125),0.0310**,(0.0158)
+Environmental Science,num_references,0.0057***,(0.0011),0.0055***,(0.0013)
+Environmental Science,num_pages,0.0356***,(0.0043),0.0397***,(0.0052)
+Environmental Science,num_fund,-0.0030,(0.0160),-0.0082,(0.0226)
+Environmental Science,const,-0.5260,(0.5409),-0.4798,(0.6736)
+Environmental Science,sigma_u,0.00,,0.00,
+Environmental Science,sigma_e,4.74,,4.77,
+Environmental Science,rho,0.00,,0.00,
+Environmental Science,Log Likelihood,"-104,821.50",,"-71,315.72",
+Environmental Science,AIC,"209,684.99",,"142,673.45",
+Environmental Science,BIC,"209,865.78",,"142,846.14",
+Environmental Science,Observations,40505,,27541,
+Environmental Science,Papers,8480,,5594,

@@ -1,0 +1,22 @@
+discipline,var,Full_coef,Full_SE,Match_coef,Match_SE
+Medicine,lag_citations,0.7539***,(0.0014),0.7322***,(0.0018)
+Medicine,init_citations,0.1683***,(0.0017),0.1491***,(0.0022)
+Medicine,funded,0.8796***,(0.0217),0.1044***,(0.0244)
+Medicine,paper_age,-0.3446***,(0.0152),-0.3956***,(0.0265)
+Medicine,paper_age_sq,-0.0016,(0.0021),-0.0133***,(0.0038)
+Medicine,mean_paper_age,-1.4983***,(0.0983),-0.6923***,(0.0033)
+Medicine,mean_paper_age_sq,0.2458***,(0.0125),0.1811***,(0.0022)
+Medicine,num_authors,0.0039***,(0.0003),0.0056***,(0.0004)
+Medicine,num_institutions,0.1088***,(0.0017),0.0485***,(0.0021)
+Medicine,num_references,0.0258***,(0.0002),0.0062***,(0.0004)
+Medicine,num_pages,0.0016***,(0.0002),0.0071***,(0.0014)
+Medicine,num_fund,-0.0221***,(0.0057),0.0016,(0.0055)
+Medicine,const,-1.0696***,(0.1501),-0.7293***,(0.0514)
+Medicine,sigma_u,1.37,,0.00,
+Medicine,sigma_e,5.69,,6.10,
+Medicine,rho,0.06,,0.00,
+Medicine,Log Likelihood,"-2,406,830.83",,"-985,268.09",
+Medicine,AIC,"4,813,703.66",,"1,970,578.17",
+Medicine,BIC,"4,813,954.53",,"1,970,805.99",
+Medicine,Observations,1139608,,380289,
+Medicine,Papers,229312,,80540,

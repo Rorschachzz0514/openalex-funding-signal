@@ -1,0 +1,3 @@
+discipline,sample,N_obs,Papers,funded_coef,funded_SE,funded_p,loglik,AIC
+Physics,Full sample,139972,28126,0.1036***,(0.0305),0.000677,-315065.76,630173.52
+Physics,PSM matched,74560,15264,0.2167***,(0.0376),8.06e-09,-168528.21,337098.41

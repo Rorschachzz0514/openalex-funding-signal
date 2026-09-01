@@ -1,0 +1,13 @@
+discipline,sample,N_obs,Papers,funded_coef,funded_SE,funded_p,loglik,AIC
+Mathematics,Full sample,7522,1527,0.6413***,(0.1981),0.00121,-15242.86,30527.72
+Mathematics,PSM matched,5684,1154,0.4300*,(0.2252),0.0563,-11739.09,23520.17
+Physics,Full sample,139972,28126,0.1036***,(0.0305),0.000677,-315065.76,630173.52
+Physics,PSM matched,74560,15264,0.2167***,(0.0376),8.06e-09,-168528.21,337098.41
+Computer Science,Full sample,363377,77100,-0.0652***,(0.0252),0.00967,-862890.69,1725823.38
+Computer Science,PSM matched,281300,60404,-0.0225,(0.0280),0.422,-678999.9,1358041.79
+Medicine,Full sample,1139608,229312,0.8796***,(0.0217),0,-2406830.83,4813703.66
+Medicine,PSM matched,380289,80540,0.1044***,(0.0244),1.84e-05,-985268.09,1970578.17
+Chemistry,Full sample,432470,87601,0.4195***,(0.0180),0,-1047583.19,2095208.38
+Chemistry,PSM matched,201200,39854,0.2239***,(0.0241),0,-470606.62,941255.23
+Environmental Science,Full sample,40505,8480,-0.0083,(0.0630),0.896,-104821.5,209684.99
+Environmental Science,PSM matched,27541,5594,0.0005,(0.0774),0.994,-71315.72,142673.45

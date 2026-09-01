@@ -1,0 +1,3 @@
+discipline,sample,N_obs,Papers,funded_coef,funded_SE,funded_p,loglik,AIC
+Medicine,Full sample,1139608,229312,0.8796***,(0.0217),0,-2406830.83,4813703.66
+Medicine,PSM matched,380289,80540,0.1044***,(0.0244),1.84e-05,-985268.09,1970578.17

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.tmp
+
+# large raw/derived data (see data/README.md)
+data/works.txt
+data/*.json
+data/*.jsonl
+data/*.pkl
+data/*.pickle
+data/tobit2_*.csv
+data/statistics_by_subjects.csv
+data/citation_per_journal.csv
+data/7_subjects_statistics.xlsx
+data/tabit_part/

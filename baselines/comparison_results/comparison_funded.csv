@@ -1,0 +1,6 @@
+model,Chemistry,Environmental Science,Medicine
+Dynamic RE Tobit (Wooldridge),0.4195***,-0.0083,0.8796***
+Negative Binomial,0.1416***,-0.0260**,0.1591***
+OLS,0.2972***,-0.1719,0.4778***
+Pooled Tobit,0.7347***,-0.2198**,2.0377***
+Static RE Tobit,0.8482***,-0.3977**,2.8930***

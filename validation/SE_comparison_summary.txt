@@ -1,0 +1,32 @@
+SE diagnostic: diagonal-Hessian SE vs. full-Hessian SE (real Mathematics data, DRE Tobit)
+Produced by se_check.py (2026-08-18 run). English summary of the original log.
+
+Conclusion: diagonal-approximation SEs systematically understate uncertainty by
+about 2x for the funded coefficient, and by 5-10x for the age-related variables.
+Cause: the diagonal approximation ignores parameter covariances (paper_age is
+inherently highly correlated with its within-group mean). The paper therefore
+reports SEs from the full numerical Hessian over the core parameters.
+================================================================
+loglik = -15,244.76   sigma_u = 1.9681
+funded diagonal SE        = 0.0983
+funded full-Hessian SE(14-dim subset) = 0.1988
+ratio (full / diagonal)   = 2.023
+
+variable              coef      diagSE   fullSE   ratio
+lag_citations        0.4235    0.0107   0.0211   1.974
+init_citations       0.6387    0.0194   0.0331   1.704
+funded               0.6850    0.0983   0.1988   2.023
+paper_age            0.5351    0.0194   0.1310   6.749
+paper_age_sq        -0.0738    0.0037   0.0184   5.013
+mean_paper_age       0.5434    0.0231   0.2228   9.649
+mean_paper_age_sq   -0.0445    0.0055   0.0375   6.843
+num_authors          0.3684    0.0264   0.0768   2.908
+num_institutions     0.0661    0.0335   0.0593   1.768
+num_references      -0.0080    0.0014   0.0018   1.357
+num_pages           -0.0248    0.0027   0.0047   1.749
+num_fund            -0.1030    0.0352   0.0602   1.714
+
+Survival check of headline results after the ~2x SE correction:
+Mathematics z~3.2 (***), Medicine z~28 (***), Chemistry z~28 (***),
+Physics z~2.7 (significant), Computer Science z~2.45 (*** -> **),
+Environmental Science remains insignificant.

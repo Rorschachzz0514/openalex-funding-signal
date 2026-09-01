@@ -1,0 +1,22 @@
+discipline,var,Full_coef,Full_SE,Match_coef,Match_SE
+Mathematics,lag_citations,0.4264***,(0.0212),0.3631***,(0.0238)
+Mathematics,init_citations,0.6373***,(0.0331),0.5924***,(0.0365)
+Mathematics,funded,0.6413***,(0.1981),0.4300*,(0.2252)
+Mathematics,paper_age,0.6649***,(0.1311),0.8205***,(0.1440)
+Mathematics,paper_age_sq,-0.0778***,(0.0184),-0.0667***,(0.0202)
+Mathematics,mean_paper_age,1.9827*,(1.0663),3.7850***,(1.1993)
+Mathematics,mean_paper_age_sq,-0.2497*,(0.1366),-0.5373***,(0.1539)
+Mathematics,num_authors,0.3776***,(0.0772),0.3006***,(0.0916)
+Mathematics,num_institutions,0.0578,(0.0590),-0.0081,(0.0689)
+Mathematics,num_references,-0.0078***,(0.0018),0.0358***,(0.0047)
+Mathematics,num_pages,-0.0242***,(0.0046),-0.0317***,(0.0050)
+Mathematics,num_fund,-0.0980,(0.0601),-0.0759,(0.0724)
+Mathematics,const,-4.6165***,(1.6351),-6.7924***,(1.8360)
+Mathematics,sigma_u,1.95,,1.98,
+Mathematics,sigma_e,3.93,,3.77,
+Mathematics,rho,0.20,,0.22,
+Mathematics,Log Likelihood,"-15,242.86",,"-11,739.09",
+Mathematics,AIC,"30,527.72",,"23,520.17",
+Mathematics,BIC,"30,673.16",,"23,659.72",
+Mathematics,Observations,7522,,5684,
+Mathematics,Papers,1527,,1154,

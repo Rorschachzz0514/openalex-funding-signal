@@ -1,0 +1,3 @@
+discipline,sample,N_obs,Papers,funded_coef,funded_SE,funded_p,loglik,AIC
+Computer Science,Full sample,363377,77100,-0.0652***,(0.0252),0.00967,-862890.69,1725823.38
+Computer Science,PSM matched,281300,60404,-0.0225,(0.0280),0.422,-678999.9,1358041.79

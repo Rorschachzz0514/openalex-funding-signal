@@ -1,0 +1,3 @@
+discipline,sample,N_obs,Papers,funded_coef,funded_SE,funded_p,loglik,AIC
+Environmental Science,Full sample,40505,8480,-0.0083,(0.0630),0.896,-104821.5,209684.99
+Environmental Science,PSM matched,27541,5594,0.0005,(0.0774),0.994,-71315.72,142673.45
